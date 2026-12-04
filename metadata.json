@@ -1,0 +1,6 @@
+{
+  "name": "پارسی‌بان",
+  "description": "اپلیکیشن جامع آموزش ادبیات فارسی پایه دهم، واژه‌نامه تحلیلی، تاریخ ادبیات، دستور زبان و آزمون‌ساز پیشرفته منطبق با جزوه درسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
